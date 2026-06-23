@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SOUNDWAVE FEST 2025</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"/>
+
+<style>
+/* ================================
+   TEMA WARNA & STYLE BARU (PINK CYBER)
+   ================================ */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #090610, #16081c, #070c18);
+    color: #f5f5f7;
+    overflow-x: hidden;
+}
+
+/* Hero Section dengan Gradasi Premium */
+.hero {
+    background: linear-gradient(135deg, #ff007f, #7000ff, #00d2ff);
+    padding: 120px 0 80px;
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 4px 15px rgba(255, 0, 127, 0.4);
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    font-weight: 900;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #e0e0e0;
+    font-weight: 500;
+}
+
+/* Judul Section dengan Aksen Garis Neon */
+.section-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #ff007f;
+    border-left: 5px solid #ff007f;
+    padding-left: 15px;
+    margin-bottom: 35px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 0 0 10px rgba(255, 0, 127, 0.5);
+}
+
+section {
+    padding: 70px 0;
+    border-bottom: 1px solid #25123e;
+}
+
+/* Label Kategori Soal */
+.soal-label {
+    display: inline-block;
+    background: transparent;
+    color: #ff007f;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 20px;
+    border: 1px solid #ff007f;
+    margin-bottom: 15px;
+    box-shadow: 0 0 8px rgba(255, 0, 127, 0.3);
+}
+
+/* ARTIST CARD (Tanpa Foto) */
+.artist-card {
+    background: rgba(21, 11, 31, 0.7);
+    border-radius: 16px;
+    padding: 30px 20px;
+    text-align: center;
+    border: 1px solid #3d1b54;
+    transition: all 0.4s ease;
+    backdrop-filter: blur(5px);
+}
+
+.artist-card:hover {
+    transform: translateY(-10px);
+    border-color: #ff007f;
+    box-shadow: 0 0 25px rgba(255, 0, 127, 0.6);
+}
+
+.artist-card h5 {
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.artist-card p {
+    color: #00d2ff;
+    font-size: 0.9rem;
+    margin-bottom: 0;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* TABEL JADWAL */
+.table-dark {
+    background-color: rgba(15, 8, 24, 0.8);
+    border: 1px solid #3d1b54;
+}
+
+.table-dark th {
+    background-color: #25123e !important;
+    color: #ff007f;
+    border-color: #3d1b54 !important;
+}
+
+.table-dark td {
+    border-color: #25123e !important;
+}
+
+/* TICKET CARD */
+.ticket-card {
+    background: rgba(15, 8, 24, 0.9);
+    border: 2px solid #ff007f;
+    border-radius: 16px;
+    padding: 35px 25px;
+    text-align: center;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 15px rgba(255, 0, 127, 0.2);
+}
+
+.ticket-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 30px rgba(255, 0, 127, 0.7);
+}
+
+.ticket-card .type {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.ticket-card .price {
+    font-size: 2.5rem;
+    color: #00d2ff;
+    font-weight: 900;
+    text-shadow: 0 0 10px rgba(0, 210, 255, 0.4);
+}
+
+/* FORM PEMBELIAN */
+.form-box {
+    background: rgba(21, 11, 31, 0.8);
+    border: 1px solid #3d1b54;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.form-control {
+    background: #0f0818;
+    border: 1px solid #3d1b54;
+    color: #fff;
+    border-radius: 8px;
+    height: 45px;
+}
+
+.form-control:focus {
+    border-color: #ff007f;
+    box-shadow: 0 0 12px rgba(255, 0, 127, 0.5);
+    background: #0f0818;
+    color: #fff;
+}
+
+/* TOMBOL NEON GRADASI */
+.btn-cyber {
+    background: linear-gradient(90deg, #ff007f, #7000ff);
+    color: #fff;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 0, 127, 0.4);
+}
+
+.btn-cyber:hover {
+    background: linear-gradient(90deg, #7000ff, #ff007f);
+    color: #fff;
+    box-shadow: 0 0 25px rgba(255, 0, 127, 0.8);
+    transform: translateY(-2px);
+}
+
+/* HUBUNGI KAMI */
+.contact-card {
+    background: rgba(15, 8, 24, 0.8);
+    border-radius: 12px;
+    padding: 25px;
+}
+.border-pink { border: 1px solid #ff007f !important; box-shadow: 0 0 10px rgba(255,0,127,0.2); }
+.border-blue { border: 1px solid #00d2ff !important; box-shadow: 0 0 10px rgba(0,210,255,0.2); }
+
+.contact-card h5 {
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: #06040a;
+    text-align: center;
+    padding: 30px;
+    color: #6a587d;
+    font-size: 0.9rem;
+    border-top: 1px solid #16081c;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <div class="container">
+        <h1>SOUNDWAVE FEST 2025</h1>
+        <p>Festival Musik Terbesar — 3 Hari, 20 Band, 1 Panggung Epik</p>
+        <p class="mb-0"><strong style="color: #00d2ff;">15–17 Agustus 2025</strong> | Gelora Bung Karno</p>
+    </div>
+</div>
+
+<section>
+    <div class="container">
+        <h2 class="section-title">Lineup Artis</h2>
+
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="artist-card">
+                    <h5>Rocket Ignition</h5>
+                    <p>Hard Rock</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="artist-card">
+                    <h5>Midnight Echo</h5>
+                    <p>Indie Pop</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="artist-card">
+                    <h5>Thunder Hollow</h5>
+                    <p>Metal</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="artist-card">
+                    <h5>The Wanderers</h5>
+                    <p>Acoustic</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="artist-card">
+                    <h5>Solar Drift</h5>
+                    <p>Psychedelic</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="artist-card">
+                    <h5>Iron Canvas</h5>
+                    <p>Progressive</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== TABEL JADWAL YANG DISESUAIKAN ==================== -->
+<section id="jadwal">
+  <div class="container">
+    
+    <!-- Judul Section Menggunakan Class Bawaan Agar Selaras -->
+    <h2 class="section-title">Jadwal Penampilan Musik</h2>
+    
+    <!-- Kontainer Tabel Menyatu Dengan Tema Gelap -->
+    <div class="table-responsive shadow-lg border-0 rounded-lg" style="overflow: hidden; background: rgba(21, 11, 31, 0.7); backdrop-filter: blur(5px); border: 1px solid #3d1b54 !important;">
+      <table class="table table-borderless align-middle mb-0" style="font-size: 1.05rem;">
+
+        <!-- Header Mengikuti Format Style .table-dark Th -->
+        <thead class="text-center" style="background-color: #25123e; font-weight: 700; border-bottom: 2px solid #ff007f;">
+          <tr>
+            <th style="width: 15%; padding: 20px 10px; color: #fff;">HARI</th>
+            <th style="width: 20%; color: #00d2ff;">WAKTU</th>
+            <th class="text-left" style="padding-left: 25px; color: #fff;">ARTIS / MUSISI</th>
+            <th style="width: 18%; color: #ff007f;">GENRE</th>
+            <th style="width: 18%; color: #00d2ff;">PANGGUNG</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <!-- ==================== HARI 1 ==================== -->
+          <tr style="background-color: rgba(15, 8, 24, 0.5); border-bottom: 1px solid #25123e;">
+            <td rowspan="2" class="text-center font-weight-bold align-middle" style="background-color: rgba(37, 18, 62, 0.4); color: #00d2ff; font-size: 1.1rem; border-right: 1px solid #3d1b54;">
+              Hari 01<br><span class="badge text-white mt-2 px-2 py-1" style="background-color: #ff007f; font-size: 0.8rem;">15 AGT</span>
+            </td>
+            <td class="text-center font-weight-bold text-white">🕒 18.00 – 19.30</td>
+            <td class="font-weight-bold text-left text-white" style="font-size: 1.25rem; padding-left: 25px; letter-spacing: 0.5px;">The Wanderers</td>
+            <td class="text-center"><span class="badge rounded-pill text-white border border-secondary px-3 py-2 font-weight-bold" style="background-color: rgba(255,255,255,0.05)">Acoustic</span></td>
+            <td class="text-center"><span class="badge rounded-pill text-white px-3 py-2 font-weight-bold" style="background-color: #ff007f; box-shadow: 0 0 10px rgba(255,0,127,0.4);">Stage B</span></td>
+          </tr>
+          <tr style="background-color: rgba(21, 11, 31, 0.5); border-bottom: 2px solid #ff007f;">
+            <td class="text-center font-weight-bold text-white">🕒 20.00 – 22.00</td>
+            <td class="font-weight-bold text-left text-white" style="font-size: 1.25rem; padding-left: 25px; letter-spacing: 0.5px;">Midnight Echo</td>
+            <td class="text-center"><span class="badge rounded-pill text-white border border-secondary px-3 py-2 font-weight-bold" style="background-color: rgba(255,255,255,0.05)">Indie Pop</span></td>
+            <td class="text-center"><span class="badge rounded-pill text-dark px-3 py-2 font-weight-bold" style="background-color: #00d2ff; box-shadow: 0 0 10px rgba(0,210,255,0.4);">Main Stage</span></td>
+          </tr>
+
+          <!-- ==================== HARI 2 ==================== -->
+          <tr style="background-color: rgba(15, 8, 24, 0.5); border-bottom: 1px solid #25123e;">
+            <td rowspan="2" class="text-center font-weight-bold align-middle" style="background-color: rgba(37, 18, 62, 0.4); color: #00d2ff; font-size: 1.1rem; border-right: 1px solid #3d1b54;">
+              Hari 02<br><span class="badge text-white mt-2 px-2 py-1" style="background-color: #ff007f; font-size: 0.8rem;">16 AGT</span>
+            </td>
+            <td class="text-center font-weight-bold text-white">🕒 17.00 – 18.30</td>
+            <td class="font-weight-bold text-left text-white" style="font-size: 1.25rem; padding-left: 25px; letter-spacing: 0.5px;">Solar Drift</td>
+            <td class="text-center"><span class="badge rounded-pill text-white border border-secondary px-3 py-2 font-weight-bold" style="background-color: rgba(255,255,255,0.05)">Psychedelic</span></td>
+            <td class="text-center"><span class="badge rounded-pill text-white px-3 py-2 font-weight-bold" style="background-color: #ff007f; box-shadow: 0 0 10px rgba(255,0,127,0.4);">Stage B</span></td>
+          </tr>
+          <tr style="background-color: rgba(21, 11, 31, 0.5); border-bottom: 2px solid #ff007f;">
+            <td class="text-center font-weight-bold text-white">🕒 19.30 – 21.30</td>
+            <td class="font-weight-bold text-left text-white" style="font-size: 1.25rem; padding-left: 25px; letter-spacing: 0.5px;">Thunder Hollow</td>
+            <td class="text-center"><span class="badge rounded-pill text-white border border-secondary px-3 py-2 font-weight-bold" style="background-color: rgba(255,255,255,0.05)">Metal</span></td>
+            <td class="text-center"><span class="badge rounded-pill text-dark px-3 py-2 font-weight-bold" style="background-color: #00d2ff; box-shadow: 0 0 10px rgba(0,210,255,0.4);">Main Stage</span></td>
+          </tr>
+
+          <!-- ==================== HARI 3 ==================== -->
+          <tr style="background-color: rgba(15, 8, 24, 0.5); border-bottom: 1px solid #25123e;">
+            <td rowspan="2" class="text-center font-weight-bold align-middle" style="background-color: rgba(37, 18, 62, 0.4); color: #00d2ff; font-size: 1.1rem; border-right: 1px solid #3d1b54;">
+              Hari 03<br><span class="badge text-white mt-2 px-2 py-1" style="background-color: #ff007f; font-size: 0.8rem;">17 AGT</span>
+            </td>
+            <td class="text-center font-weight-bold text-white">🕒 18.00 – 19.00</td>
+            <td class="font-weight-bold text-left text-white" style="font-size: 1.25rem; padding-left: 25px; letter-spacing: 0.5px;">Iron Canvas</td>
+            <td class="text-center"><span class="badge rounded-pill text-white border border-secondary px-3 py-2 font-weight-bold" style="background-color: rgba(255,255,255,0.05)">Progressive</span></td>
+            <td class="text-center"><span class="badge rounded-pill text-white px-3 py-2 font-weight-bold" style="background-color: #ff007f; box-shadow: 0 0 10px rgba(255,0,127,0.4);">Stage B</span></td>
+          </tr>
+          <tr style="background-color: rgba(21, 11, 31, 0.5);">
+            <td class="text-center font-weight-bold text-white">🕒 20.00 – 22.30</td>
+            <td class="font-weight-bold text-left text-white" style="font-size: 1.25rem; padding-left: 25px; letter-spacing: 0.5px;">Rocket Ignition</td>
+            <td class="text-center"><span class="badge rounded-pill text-white border border-secondary px-3 py-2 font-weight-bold" style="background-color: rgba(255,255,255,0.05)">Hard Rock</span></td>
+            <td class="text-center"><span class="badge rounded-pill text-dark px-3 py-2 font-weight-bold" style="background-color: #00d2ff; box-shadow: 0 0 10px rgba(0,210,255,0.4);">Main Stage</span></td>
+          </tr>
+        </tbody>
+
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2 class="section-title">Harga Tiket</h2>
+
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="ticket-card">
+                    <div class="type">Regular</div>
+                    <div class="price">150K</div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="ticket-card">
+                    <div class="type" style="color: #ff007f;">VIP</div>
+                    <div class="price" style="color: #fff; text-shadow: 0 0 10px rgba(255,255,255,0.3)">350K</div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="ticket-card" style="border-color: #00d2ff;">
+                    <div class="type" style="color: #00d2ff;">VVIP</div>
+                    <div class="price">750K</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2 class="section-title">Hubungi Kami</h2>
+
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card contact-card border-blue">
+                    <h5>Kontak Resmi</h5>
+                    <p class="mb-2">📧 Email: <span style="color: #00d2ff;">soundwave@email.com</span></p>
+                    <p class="mb-0">📞 Telp: <span style="color: #00d2ff;">08123456789</span></p>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="card contact-card border-pink">
+                    <h5>Media Sosial</h5>
+                    <p class="mb-2">📸 Instagram: <span style="color: #ff007f;">@soundwave</span></p>
+                    <p class="mb-0">🎵 TikTok: <span style="color: #ff007f;">@soundwave</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p class="mb-0">© SOUNDWAVE FEST 2025. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
